@@ -1,0 +1,2 @@
+# galih
+data diri galih
